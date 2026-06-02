@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Dead Redemption 2 — Лор</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&display=swap');
+    :root {
+      --paper: #f2e4c7;
+      --dust: #d8c8ab;
+      --line: #3f372d;
+      --red: #981b1b;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cinzel', serif;
+      background: #090909;
+      color: var(--paper);
+      background-image: linear-gradient(to bottom, rgba(155, 29, 29, 0.12), rgba(0, 0, 0, 0));
+    }
+
+    .logo-font { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 56px 24px 64px; }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 18px;
+    }
+
+    .head h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); text-transform: uppercase; }
+
+    .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+    .nav a { color: var(--paper); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+    .nav a:hover { color: #fff; border-color: #857150; }
+
+    .hero-line {
+      margin-top: 10px;
+      color: #bca986;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+
+    .content {
+      margin-top: 28px;
+      max-width: 930px;
+      color: var(--dust);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    .content p { margin: 0 0 16px; }
+
+    .quote {
+      margin: 16px 0 22px;
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      color: #e2d1b1;
+      font-size: 15px;
+      letter-spacing: 0.04em;
+    }
+
+    .accent { color: #dcbf8f; }
+    .danger { color: #cb7b7b; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1 class="logo-font">Лор RDR2</h1>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="characters.html">Персонажи</a>
+        <a href="gang.html">Банда</a>
+        <a href="world.html">Мир</a>
+      </nav>
+    </header>
+
+    <p class="hero-line">Архив Пинкертона: краткая хронология распада банды Ван дер Линде</p>
+
+    <section class="content">
+      <p>Сюжет Red Dead Redemption 2 стартует после провального ограбления в Блэкуотере. Именно это событие становится точкой невозврата для банды Ван дер Линде: они уходят в горы Амбарино, теряют людей, деньги и время, а вместе с этим теряют и уверенность, что смогут начать жизнь заново.</p>
+      <p>Дальше история превращается в цепочку лагерей, переездов и нарастающей паники. Каждое новое дело, которое Датч объявляет "последним", только глубже затягивает группу в конфликт с законом, армией и частными агентствами. Мир вокруг становится более цивилизованным, но для банды это означает не безопасность, а <span class="danger">конец пространства для свободы</span>.</p>
+      <p>Через Артура Моргана игра показывает внутренний перелом человека, который всю жизнь верил в семью и кодекс банды. Он видит, как идеалы Датча разрушаются, а решения лидера становятся все более жестокими и оторванными от реальности.</p>
+
+      <p class="quote">"Мы не преступники, мы просто люди, которым не оставили места" - лейтмотив всей истории, который с каждой главой звучит все более горько.</p>
+
+      <p>Ключевая сила лора в том, что это не только вестерн про ограбления. Это трагедия о старении эпохи, о вине перед близкими, о преданности, которая перестает быть добродетелью, когда ведет к гибели. Концовка Артура закрепляет главный мотив игры: <span class="accent">искупление возможно, но не отменяет последствий</span>.</p>
+      <p>На уровне мира RDR2 постоянно подчеркивает контраст между "старым" и "новым": телеграф и железная дорога против кочевого лагеря, корпоративный капитал против личной чести, городская бюрократия против закона револьвера. Поэтому история ощущается не локальной драмой банды, а большой хроникой исчезновения Дикого Запада.</p>
+    </section>
+  </main>
+</body>
+</html>

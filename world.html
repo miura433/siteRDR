@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Dead Redemption 2 — Мир</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&display=swap');
+    :root {
+      --paper: #f2e4c7;
+      --dust: #d8c8ab;
+      --line: #39342d;
+      --accent: #c8ab7d;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cinzel', serif;
+      background: #0a0a0a;
+      color: var(--paper);
+      background-image: linear-gradient(to bottom, rgba(154, 30, 30, 0.1), rgba(0, 0, 0, 0));
+    }
+
+    .logo-font { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 56px 24px 64px; }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 18px;
+    }
+
+    .head h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); text-transform: uppercase; }
+    .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+    .nav a { color: var(--paper); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+    .nav a:hover { color: #fff; border-color: #8b7b61; }
+
+    .subtitle {
+      margin-top: 10px;
+      color: #c7b087;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+
+    .content {
+      margin-top: 28px;
+      max-width: 930px;
+      color: var(--dust);
+      line-height: 1.74;
+      font-size: 16px;
+    }
+
+    .content p { margin: 0 0 15px; }
+
+    .regions {
+      margin-top: 22px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 12px;
+      color: var(--accent);
+      line-height: 2;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1 class="logo-font">Мир Игры</h1>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="lore.html">Лор</a>
+        <a href="characters.html">Персонажи</a>
+        <a href="gang.html">Банда</a>
+      </nav>
+    </header>
+
+    <p class="subtitle">Карта мира как история столкновения фронтира и цивилизации</p>
+
+    <section class="content">
+      <p>Мир Red Dead Redemption 2 построен так, чтобы окружение само рассказывало сюжет. География меняется от почти первобытной природы до индустриального города, и этот переход точно отражает судьбу персонажей.</p>
+      <p>В Амбарино доминируют холод, изоляция и борьба за выживание. Белый снег глушит звук и превращает любое перемещение в риск. Это пространство задает стартовую тональность игры: банда не контролирует ситуацию, она просто пытается не исчезнуть.</p>
+      <p>Нью-Гановер и Валентайн показывают более привычный фронтир: скот, салуны, железная дорога, небольшие фермы и постоянное насилие на бытовом уровне. Здесь еще живы старые правила, но они уже не дают стабильности.</p>
+      <p>Лемойн, особенно район Сент-Дени, демонстрирует противоположный полюс. Электрический свет, фабрики, трамваи, банки и организованная полиция создают мир, где романтика Дикого Запада выглядит анахронизмом. Для Артура это территория, в которой его образ жизни окончательно становится "лишним".</p>
+
+      <div class="regions">
+        Амбарино - выживание | Нью-Гановер - фронтир | Лемойн - цивилизация | Сент-Дени - будущее без ковбоев
+      </div>
+
+      <p>Отдельно стоит отметить, как погода и время суток влияют на восприятие истории. Туман, дождь, ночные пожары лагерей, рассветы в горах и закаты на равнинах не просто декоративны - они подчеркивают эмоциональное состояние героев и добавляют миру документальную достоверность.</p>
+      <p>Именно за счет такого дизайна карта RDR2 воспринимается как полноценный персонаж. Она не служит фоном для миссий, а постоянно напоминает: эпоха меняется быстрее, чем люди успевают к ней приспособиться.</p>
+    </section>
+  </main>
+</body>
+</html>

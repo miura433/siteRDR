@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Dead Redemption 2 — Главная</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&display=swap');
+
+    :root {
+      --rdr-red: #991818;
+      --paper: #f2e4c7;
+      --dust: #c5b28f;
+      --line: #3c342b;
+      --coal: #080808;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cinzel', serif;
+      background: #060606;
+      color: var(--paper);
+      min-height: 100vh;
+      background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0));
+    }
+
+    .logo-font { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+
+    .screen {
+      min-height: 100vh;
+      background: var(--coal);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .screen::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.15;
+      pointer-events: none;
+      background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.2) 1px, transparent 1px);
+      background-size: 3px 3px;
+    }
+
+    .screen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.78));
+    }
+
+    .top {
+      position: relative;
+      z-index: 2;
+      padding: 28px 24px 0;
+      display: flex;
+      justify-content: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+    .top a {
+      color: #f5e7c8;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+    .top a:hover {
+      color: #fff;
+      border-color: #8d7b5a;
+    }
+
+    .brand {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      text-transform: uppercase;
+      line-height: 0.92;
+      padding: 14px 16px 0;
+    }
+    .brand .line { display: block; font-size: clamp(3.2rem, 9vw, 7.2rem); color: #f3ead6; }
+    .brand .ii { color: var(--rdr-red); }
+
+    .hero {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      margin-top: 20px;
+      height: 34vh;
+      min-height: 200px;
+      border-top: 1px solid #3b3b3b;
+      border-bottom: 1px solid #3b3b3b;
+      background-image:
+        linear-gradient(to right, rgba(0,0,0,0.75), transparent 15%, transparent 85%, rgba(0,0,0,0.75)),
+        linear-gradient(to bottom, rgba(145, 21, 21, 0.12), rgba(0, 0, 0, 0.25)),
+        url('assets/rdr2-hero.jpg'),
+        url('https://images7.alphacoders.com/903/903291.jpg');
+      background-position: center;
+      background-size: cover;
+      filter: grayscale(1) contrast(1.12) brightness(0.76);
+    }
+
+    .intro {
+      position: relative;
+      z-index: 2;
+      max-width: 980px;
+      margin: 28px auto 0;
+      padding: 0 24px;
+      text-align: center;
+    }
+
+    .intro p {
+      margin: 0;
+      color: var(--dust);
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .lore-note {
+      position: relative;
+      z-index: 2;
+      max-width: 980px;
+      margin: 18px auto 0;
+      padding: 0 24px;
+      color: #d8c7a6;
+      line-height: 1.7;
+      font-size: 15px;
+    }
+
+    .lore-note p { margin: 0 0 12px; }
+
+    .menu-strip {
+      position: relative;
+      z-index: 2;
+      margin: auto 24px 26px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      text-align: center;
+      text-transform: uppercase;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: #dcc8a0;
+    }
+
+    .menu-strip span {
+      border-left: 1px solid #5e4e36;
+      padding-left: 12px;
+    }
+
+    .menu-strip span:first-child {
+      border-left: 0;
+      padding-left: 0;
+    }
+
+    @media (min-width: 768px) {
+      .top { padding-left: 48px; padding-right: 48px; }
+      .intro, .lore-note { padding-left: 48px; padding-right: 48px; }
+      .hero { height: 36vh; }
+      .menu-strip { margin-left: 48px; margin-right: 48px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="screen">
+    <header class="top">
+      <a href="lore.html">Лор</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="gang.html">Банда</a>
+      <a href="world.html">Мир</a>
+    </header>
+
+    <h1 class="brand logo-font">
+      <span class="line">Red Dead</span>
+      <span class="line">Redemption <span class="ii">II</span></span>
+    </h1>
+
+    <section class="hero" aria-label="Фоновое изображение заснеженного города"></section>
+
+    <section class="intro">
+      <p>1899 год. Эпоха вне закона умирает. Америка выбирает порядок, а старый Запад сгорает в пыли, снегу и крови.</p>
+    </section>
+
+    <section class="lore-note">
+      <p>Этот сайт собран как внутриигровое досье: хронология падения банды Ван дер Линде, ключевые фигуры, внутренние конфликты и география регионов, в которых разворачивается история Артура Моргана.</p>
+      <p>Каждая страница раскрывает отдельный аспект лора Red Dead Redemption 2 и сохраняет стиль мрачного меню игры: черный фон, песочный текст, красные акценты и строгая типографика.</p>
+    </section>
+
+    <footer class="menu-strip">
+      <span>Только сюжет и лор</span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Dead Redemption 2 — Персонажи</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&display=swap');
+    :root {
+      --paper: #f2e4c7;
+      --dust: #d7c3a0;
+      --line: #463226;
+      --danger: #be6767;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cinzel', serif;
+      background: #100b0b;
+      color: var(--paper);
+      background-image: linear-gradient(to bottom, rgba(155, 29, 29, 0.14), rgba(0, 0, 0, 0));
+    }
+
+    .logo-font { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 56px 24px 64px; }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 18px;
+    }
+
+    .head h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); text-transform: uppercase; }
+    .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+    .nav a { color: var(--paper); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+    .nav a:hover { color: #fff; border-color: #8a7258; }
+
+    .subtitle {
+      margin-top: 10px;
+      color: #c6ad82;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+
+    .list { margin-top: 26px; max-width: 980px; }
+    .item { border-top: 1px solid var(--line); padding: 18px 0; }
+    .item h2 {
+      margin: 0;
+      font-size: clamp(1.28rem, 2.8vw, 1.8rem);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #f6e8cb;
+    }
+
+    .role {
+      margin: 6px 0 10px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #b79b70;
+    }
+
+    .item p { margin: 0 0 10px; color: var(--dust); line-height: 1.72; }
+    .risk { color: var(--danger); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1 class="logo-font">Персонажи</h1>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="lore.html">Лор</a>
+        <a href="gang.html">Банда</a>
+        <a href="world.html">Мир</a>
+      </nav>
+    </header>
+
+    <p class="subtitle">Личные досье ключевых фигур: идеалы, страхи, переломные точки</p>
+
+    <section class="list">
+      <article class="item">
+        <h2>Артур Морган</h2>
+        <p class="role">Правая рука Датча | Полевая разведка и силовые операции</p>
+        <p>Артур вырос в банде, поэтому долгие годы воспринимал ее как единственную возможную семью. Он практичен, жесток в работе и умеет принимать трудные решения, но внутри остается человеком с сильным моральным ориентиром.</p>
+        <p>Его арка строится на постепенном конфликте между верностью и совестью. Чем глубже Артур видит последствия действий банды для мирных людей, тем острее становится выбор: подчиниться лидеру или сохранить остатки чести.</p>
+      </article>
+
+      <article class="item">
+        <h2>Датч Ван дер Линде</h2>
+        <p class="role">Лидер банды | Идеолог "свободы любой ценой"</p>
+        <p>Датч харизматичен и умеет вдохновлять, но его убеждения постепенно подменяются потребностью оставаться правым. Он начинает видеть предателей в тех, кто задает неудобные вопросы, и требует все большей жертвы во имя абстрактной мечты.</p>
+        <p>По мере развития сюжета лидер превращается из романтического бунтаря в источник хаоса. Для банды это означает, что самые опасные решения принимаются не из необходимости, а из гордости.</p>
+      </article>
+
+      <article class="item">
+        <h2>Джон Марстон</h2>
+        <p class="role">Стрелок банды | Связующее звено между RDR2 и RDR1</p>
+        <p>Джон стремится защитить Эбигейл и сына, но прошлое постоянно возвращает его к насилию. В отличие от Артура, он еще только учится брать ответственность за последствия своих решений.</p>
+        <p>Его путь показывает, как трудно выйти из системы, где смерть и грабеж считаются работой. Именно поэтому линия Джона становится продолжением темы искупления уже после крушения банды.</p>
+      </article>
+
+      <article class="item">
+        <h2>Мика Белл</h2>
+        <p class="role">Провокатор | Катализатор внутреннего раскола</p>
+        <p>Мика действует как дестабилизирующая сила: он подталкивает Датча к жестким решениям, усиливает атмосферу подозрительности и сознательно разрывает старые связи внутри лагеря.</p>
+        <p class="risk">Его присутствие ускоряет распад банды и превращает внутренние конфликты в открытую войну интересов.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

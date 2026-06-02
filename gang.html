@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Red Dead Redemption 2 — Банда</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;600&display=swap');
+    :root {
+      --paper: #f2e4c7;
+      --dust: #d8c8ab;
+      --line: #47382c;
+      --accent: #d7b987;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Cinzel', serif;
+      background: #0c0b0b;
+      color: var(--paper);
+      background-image: linear-gradient(to bottom, rgba(122, 20, 20, 0.12), rgba(0, 0, 0, 0));
+    }
+
+    .logo-font { font-family: 'Bebas Neue', sans-serif; letter-spacing: 0.04em; }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 56px 24px 64px; }
+
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 18px;
+    }
+
+    .head h1 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.8rem); text-transform: uppercase; }
+    .nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+    .nav a { color: var(--paper); text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px; }
+    .nav a:hover { color: #fff; border-color: #8d7a5b; }
+
+    .subtitle {
+      margin-top: 10px;
+      color: #c8b18a;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+
+    .content {
+      margin-top: 28px;
+      max-width: 930px;
+      color: var(--dust);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    .content p { margin: 0 0 15px; }
+
+    .rules {
+      margin-top: 22px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 0;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 12px;
+      line-height: 2;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1 class="logo-font">Банда Ван дер Линде</h1>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="lore.html">Лор</a>
+        <a href="characters.html">Персонажи</a>
+        <a href="world.html">Мир</a>
+      </nav>
+    </header>
+
+    <p class="subtitle">Лагерь как семья, грабеж как ремесло, недоверие как финал</p>
+
+    <section class="content">
+      <p>Банда Ван дер Линде живет как кочевая община: лагерь собирается в глуши, назначаются дежурства, распределяются припасы, а каждый участник вносит вклад - деньгами, охотой или риском во время вылазок. Это создает ощущение семьи, где каждый якобы защищает каждого.</p>
+      <p>Но внутри этой структуры всегда есть трещина. Доход зависит от насилия, а насилие требует все более рискованных дел. Любое проваленное ограбление оборачивается не просто финансовой потерей, а новой волной подозрений и поиском виноватых.</p>
+      <p>По мере развития сюжета банда перестает быть единым организмом. Артур и Хозия пытаются сохранить человеческие границы, тогда как Датч и его сторонники готовы ломать их ради выживания. Конфликт ценностей постепенно становится важнее конфликтов с внешними врагами.</p>
+      <p>Именно поэтому распад банды в RDR2 ощущается так болезненно: это не крах преступной группы, а уничтожение редкой формы принадлежности. Люди, которые делили костер и еду, в финале оказываются по разные стороны прицела.</p>
+
+      <div class="rules">
+        Кодекс банды: верность | вклад в общий лагерь | подчинение лидеру | молчание перед законом
+      </div>
+
+      <p>Важный элемент лора - лагерные сцены. Через разговоры у костра, бытовые поручения и личные просьбы раскрывается, кем участники были до банды и кем хотели бы стать после нее. Это делает финальный раскол не сюжетным приемом, а неизбежной драмой живых людей.</p>
+    </section>
+  </main>
+</body>
+</html>
